@@ -18,8 +18,8 @@ log = logging.getLogger(__name__)
 
 BASE_URL = "https://api.sejm.gov.pl/sejm"
 TERM = 10
-DATE_FROM = date(2023, 11, 13)
-DATE_TO = date(2024, 12, 31)
+DATE_FROM = date(2025, 1, 1)
+DATE_TO = date(2025, 12, 31)
 DATA_DIR = Path("data")
 PAGE_SIZE = 100
 REQUEST_DELAY = 0.15
