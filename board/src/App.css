@@ -1,0 +1,358 @@
+/* Scientific poster (single page A1 landscape) */
+
+:root {
+  --paper: #ffffff;
+  --ink: #111827;
+  --muted: #4b5563;
+  --line: rgba(17, 24, 39, 0.14);
+  --panel: rgba(255, 255, 255, 0.88);
+  --panel2: rgba(255, 255, 255, 0.72);
+  --shadow: 0 10px 26px rgba(0, 0, 0, 0.10);
+  --radius: 14px;
+}
+
+body {
+  color: var(--ink);
+  background: radial-gradient(1100px 700px at 10% 5%, #eff6ff 0%, #f8fafc 45%, #ffffff 100%);
+}
+
+.posterPage {
+  min-height: 100vh;
+  padding: 18px 18px 14px;
+  box-sizing: border-box;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.posterHeader {
+  display: grid;
+  grid-template-columns: 1.35fr 1fr;
+  gap: 14px;
+  align-items: start;
+}
+
+.posterTitleBlock {
+  padding: 16px 16px 14px;
+  border-radius: var(--radius);
+  background: linear-gradient(180deg, rgba(59, 130, 246, 0.12), rgba(255, 255, 255, 0.85));
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.posterKicker {
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.posterTitle {
+  margin: 8px 0 6px;
+  font-size: 26px;
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+}
+
+.posterMeta {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.posterSummary {
+  padding: 14px 14px 12px;
+  border-radius: var(--radius);
+  background: linear-gradient(180deg, rgba(16, 185, 129, 0.10), rgba(255, 255, 255, 0.85));
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+}
+
+.summaryTitle {
+  font-size: 14px;
+  font-weight: 750;
+  margin-bottom: 8px;
+}
+
+.summaryTitle2 {
+  margin-top: 12px;
+}
+
+.posterIntro {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+  padding-top: 12px;
+  border-top: 1px solid var(--line);
+}
+
+.posterIntroBlock {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 10px 11px;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.summaryList {
+  margin: 0;
+  padding-left: 18px;
+  color: var(--ink);
+  font-size: 13px;
+  line-height: 1.35;
+}
+
+.summaryList li {
+  margin: 8px 0;
+}
+
+.posterGrid {
+  display: grid;
+  grid-template-columns: 1.1fr 1fr;
+  grid-auto-rows: minmax(240px, auto);
+  gap: 14px;
+  align-items: stretch;
+}
+
+.panel {
+  border-radius: var(--radius);
+  background: var(--panel);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+.panelTall {
+  grid-row: span 2;
+}
+
+.panelWide {
+  grid-column: 1 / -1;
+}
+
+.panelHeader {
+  padding: 12px 12px 10px;
+  border-bottom: 1px solid var(--line);
+  background: linear-gradient(180deg, rgba(0, 0, 0, 0.03), rgba(0, 0, 0, 0));
+}
+
+.panelTitle {
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+.panelSubtitle {
+  font-size: 12px;
+  color: var(--muted);
+  margin-top: 2px;
+}
+
+.panelBody {
+  padding: 12px;
+  display: grid;
+  gap: 12px;
+  background: var(--panel2);
+}
+
+.grid2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.grid3 {
+  grid-template-columns: 1.2fr 1fr 1fr;
+}
+
+.grid1 {
+  grid-template-columns: 1fr;
+}
+
+.stack {
+  display: grid;
+  gap: 12px;
+  align-content: start;
+}
+
+.figure {
+  margin: 0;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  overflow: hidden;
+  background: #ffffff;
+}
+
+.figureMedia {
+  display: block;
+  background: #ffffff;
+}
+
+.figureMedia img {
+  width: 100%;
+  height: 240px;
+  object-fit: contain;
+  display: block;
+  background: #ffffff;
+}
+
+.figureCaption {
+  padding: 8px 9px 9px;
+  border-top: 1px solid var(--line);
+  background: rgba(0, 0, 0, 0.02);
+}
+
+.figureTitle {
+  font-size: 12px;
+  font-weight: 750;
+}
+
+.figureSubtitle {
+  margin-top: 2px;
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.25;
+}
+
+.posterFooter {
+  font-size: 12px;
+  color: var(--muted);
+  padding: 8px 4px 0;
+}
+
+.callout {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  background: #ffffff;
+  padding: 10px 11px 11px;
+  text-align: left;
+  grid-column: 1 / -1;
+}
+
+.calloutTitle {
+  font-size: 12px;
+  font-weight: 850;
+  letter-spacing: -0.01em;
+}
+
+.calloutBody {
+  margin-top: 6px;
+  font-size: 12px;
+  line-height: 1.35;
+  color: var(--ink);
+}
+
+.calloutLead {
+  margin-bottom: 6px;
+}
+
+.calloutList {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.calloutList li {
+  margin: 4px 0;
+}
+
+.calloutBullets {
+  margin: 0;
+  padding-left: 18px;
+}
+
+.calloutBullets li {
+  margin: 4px 0;
+}
+
+.calloutNote {
+  margin-top: 8px;
+  color: var(--muted);
+  font-size: 11px;
+  line-height: 1.25;
+}
+
+.statsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 12px;
+  margin-bottom: 8px;
+}
+
+.statsGridCompact {
+  gap: 6px 10px;
+}
+
+.stat {
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 7px 8px;
+  background: rgba(0, 0, 0, 0.015);
+}
+
+.statK {
+  font-size: 11px;
+  color: var(--muted);
+  line-height: 1.1;
+}
+
+.statV {
+  margin-top: 2px;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+}
+
+@media (max-width: 1100px) {
+  .posterHeader {
+    grid-template-columns: 1fr;
+  }
+  .posterIntro {
+    grid-template-columns: 1fr;
+  }
+  .posterGrid {
+    grid-template-columns: 1fr;
+  }
+  .panelTall {
+    grid-row: auto;
+  }
+  .grid3 {
+    grid-template-columns: 1fr;
+  }
+  .figureMedia img {
+    height: 260px;
+  }
+}
+
+@media print {
+  body {
+    background: #ffffff !important;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  @page {
+    size: A1 landscape;
+    margin: 12mm;
+  }
+
+  .posterPage {
+    padding: 0;
+    gap: 10px;
+  }
+
+  .panel,
+  .posterTitleBlock,
+  .posterSummary {
+    box-shadow: none !important;
+  }
+
+  .figureMedia img {
+    height: 210px;
+  }
+
+  a {
+    text-decoration: none;
+  }
+}
